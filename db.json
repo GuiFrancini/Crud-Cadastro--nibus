@@ -1,0 +1,34 @@
+{
+  "onibus": [
+    {
+      "id": "e378",
+      "modeloCarroceria": "Apache vip II",
+      "marcaCarroceria": "Caio",
+      "modeloChassi": "1722M",
+      "marcaChassi": "Mercedes-Benz",
+      "anoFabricacao": "2011",
+      "tipo": "intermunicipal",
+      "numeroAssentos": "37",
+      "placa": "DAO-6437",
+      "numeroPortas": "3",
+      "pisoBaixo": false,
+      "portasEsquerda": false,
+      "prefixo": "21.905"
+    },
+    {
+      "id": "4551",
+      "marcaCarroceria": "Caio",
+      "modeloCarroceria": "Apache vip IV",
+      "marcaChassi": "Mercedes-Benz",
+      "modeloChassi": "1724l",
+      "anoFabricacao": "2019",
+      "prefixo": "21.640",
+      "numeroAssentos": "30",
+      "numeroPortas": "5",
+      "tipo": "intermunicipal",
+      "placa": "GWH-4631",
+      "pisoBaixo": false,
+      "portasEsquerda": true
+    }
+  ]
+}
